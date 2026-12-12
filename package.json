@@ -1,6 +1,6 @@
 {
 	"name": "pi-streaming-guard",
-	"version": "0.1.21",
+	"version": "0.1.22",
 	"description": "Keep Pi's TUI responsive during long streamed responses with incremental Markdown rendering",
 	"type": "module",
 	"license": "MIT",
@@ -56,7 +56,7 @@
 		"@earendil-works/pi-ai": "1.5.0",
 		"@earendil-works/pi-coding-agent": "1.5.0",
 		"@earendil-works/pi-tui": "1.5.0",
-		"pi-native-host": "npm:@earendil-works/pi-coding-agent@1.9.1",
+		"pi-native-host": "npm:@earendil-works/pi-coding-agent@1.10.0",
 		"@types/node": "22.19.19",
 		"tsx": "4.22.1",
 		"typescript": "5.9.3",
